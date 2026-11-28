@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="bgGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(950 220) rotate(130) scale(460)">
+      <stop stop-color="#3B7A75" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#3B7A75" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 540) rotate(30) scale(420)">
+      <stop stop-color="#1F4E5F" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#1F4E5F" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#A7E8DF" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#3B7A75" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1F4E5F" stop-opacity="0.78" />
+    </radialGradient>
+  </defs>
+
+  <!-- Warm off-white background -->
+  <rect width="1200" height="630" fill="#FAF9F6" />
+  <rect width="1200" height="630" fill="url(#bgGlow1)" />
+  <rect width="1200" height="630" fill="url(#bgGlow2)" />
+
+  <!-- Subtle organic breathing orb illustration -->
+  <circle cx="940" cy="290" r="175" fill="url(#orbGrad)" />
+  <circle cx="940" cy="290" r="215" stroke="#3B7A75" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="8 10" />
+
+  <!-- Minimalist waveform inside orb -->
+  <rect x="862" y="272" width="12" height="36" rx="6" fill="#FAF9F6" fill-opacity="0.88" />
+  <rect x="888" y="250" width="12" height="80" rx="6" fill="#FAF9F6" fill-opacity="0.95" />
+  <rect x="914" y="226" width="12" height="128" rx="6" fill="#FAF9F6" />
+  <rect x="940" y="242" width="12" height="96" rx="6" fill="#FAF9F6" fill-opacity="0.95" />
+  <rect x="966" y="262" width="12" height="56" rx="6" fill="#FAF9F6" fill-opacity="0.88" />
+  <rect x="992" y="276" width="12" height="28" rx="6" fill="#FAF9F6" fill-opacity="0.78" />
+
+  <!-- Brand pill -->
+  <rect x="84" y="96" width="446" height="44" rx="22" fill="#E4F1EE" stroke="#CBE0DC" stroke-width="1.5" />
+  <circle cx="112" cy="118" r="6" fill="#3B7A75" />
+  <text x="132" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="19" font-weight="600" fill="#1F4E5F">
+    Peer Listening • Non-Clinical • 18+ Only (India)
+  </text>
+
+  <!-- Main headline -->
+  <text x="84" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#1F4E5F">
+    Unmute
+  </text>
+  <text x="84" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6" fill="#1F2933">
+    No lectures. No judgment.
+  </text>
+  <text x="84" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6" fill="#3B7A75">
+    Just someone who actually listens.
+  </text>
+
+  <!-- Subtext -->
+  <text x="84" y="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" fill="#52606D">
+    Free (₹0) 40-minute confidential calls for Indian students
+  </text>
+  <text x="84" y="454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" fill="#52606D">
+    and young professionals. Camera optional • Never recorded.
+  </text>
+
+  <!-- Bottom trust pills -->
+  <rect x="84" y="506" width="164" height="40" rx="10" fill="#FFFFFF" stroke="#DFE7E4" />
+  <text x="106" y="532" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F4E5F">
+    ✓ ₹0 Free Pilot
+  </text>
+
+  <rect x="264" y="506" width="206" height="40" rx="10" fill="#FFFFFF" stroke="#DFE7E4" />
+  <text x="286" y="532" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F4E5F">
+    ✓ Aliases Accepted
+  </text>
+
+  <rect x="486" y="506" width="234" height="40" rx="10" fill="#FFFFFF" stroke="#DFE7E4" />
+  <text x="508" y="532" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F4E5F">
+    ✓ Zero Tracking Code
+  </text>
+</svg>

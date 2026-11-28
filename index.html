@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unmute — Confidential Peer Listening for Students &amp; Young Adults (India)</title>
+  <meta name="description" content="Unmute is a free (₹0), non-clinical peer-listening space in India for 18+ students and young professionals. No lectures, no judgment—just someone who actually listens." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1F4E5F" id="themeColorMeta" />
+
+  <!-- Open Graph & Social Previews (WhatsApp / Instagram / Reddit) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Unmute" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="Unmute — Free Confidential Peer Listening (18+, India)" />
+  <meta property="og:description" content="No lectures. No judgment. Just someone who actually listens. Free 40-minute peer-listening calls for 18+ students &amp; young professionals in India." />
+  <meta property="og:image" content="assets/og-card.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Unmute — Free Confidential Peer Listening (18+, India)" />
+  <meta name="twitter:description" content="A ₹0 non-clinical peer-listening space for Indian students &amp; young professionals (18+). Audio-only welcome, never recorded." />
+  <meta name="twitter:image" content="assets/og-card.svg" />
+
+  <!-- Minimalist SVG Favicon (Zero External Requests) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Apply saved Calm Dark / Warm Light theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('unmute_theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          var meta = document.getElementById('themeColorMeta');
+          if (meta) meta.setAttribute('content', '#0F171A');
+        }
+      } catch (_e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- STICKY TOP CHROME: CRISIS BAR + GLASSMORPHIC HEADER + READING PROGRESS -->
+  <div class="top-chrome">
+    <div class="crisis-bar" role="region" aria-label="Emergency mental health helplines">
+      Feeling unsafe or thinking about self-harm? Please don't wait for a slot. Call
+      <a href="tel:14416">Tele-MANAS: 14416</a> or
+      <a href="tel:18005990019">Kiran: 1800-599-0019</a> (Free, 24×7, India) •
+      <a href="#helplines">All Helplines</a>
+    </div>
+
+    <header>
+      <div class="container nav-wrap">
+        <a href="#hero" class="logo">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span>Unmute</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+            <li><a class="nav-link" href="#boundaries">What We Offer</a></li>
+            <li><a class="nav-link" href="#faq">FAQ</a></li>
+            <li><a class="nav-link" href="#helplines">Helplines</a></li>
+            <li><a href="#book" class="btn btn-primary btn-sm">Book a Call</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-btn"
+            id="themeToggle"
+            aria-pressed="false"
+            aria-label="Switch to Calm Dark Late Evening theme"
+          >
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-label">Late Evening</span>
+          </button>
+          <button
+            type="button"
+            class="menu-btn"
+            id="menuBtn"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#boundaries">What We Offer / Don't Offer</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy &amp; Disclaimer</a>
+        <a href="#helplines">Emergency Helplines</a>
+        <a href="#book" class="btn btn-primary">Book a Free Listening Call</a>
+      </nav>
+
+      <div class="reading-progress" aria-hidden="true">
+        <div class="reading-progress-fill" id="readingProgressFill"></div>
+      </div>
+    </header>
+  </div>
+
+  <main id="mainContent">
+    <!-- HERO SECTION + 3D BREATHING ORB + 2D WAVEFORM -->
+    <section id="hero" class="hero">
+      <div class="hero-ambient-fallback" id="heroFallback" aria-hidden="true"></div>
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill">Peer Listening • Non-Clinical • 18+ Only (India)</span>
+          <h1>No lectures. No judgment. Just someone who actually listens.</h1>
+          <p class="hero-lead">
+            <strong>Unmute</strong> is a confidential peer-listening space for Indian students and young professionals carrying heavy days—exam pressure, breakups, loneliness, family friction, or career confusion. Book a 40-minute audio or Google Meet call to talk it out with a real human.
+          </p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary">Book a Free Listening Call</a>
+            <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+          </div>
+          <div class="trust-strip">
+            <span>Free pilot sessions (₹0)</span>
+            <span>Audio-only or camera-off welcome</span>
+            <span>Never recorded</span>
+            <span>Aliases accepted</span>
+          </div>
+        </div>
+
+        <!-- 2D Interactive "Unmute the Silence" Visual Waveform -->
+        <aside class="waveform-card" id="waveformCard" aria-label="Interactive visual soundwave">
+          <button
+            type="button"
+            class="waveform-trigger"
+            id="waveformBtn"
+            aria-pressed="false"
+          >
+            <span class="waveform-header">
+              <span class="waveform-badge">
+                <span class="waveform-status-dot" aria-hidden="true"></span>
+                <span id="waveformStateLabel">Muted Silence</span>
+              </span>
+              <span class="waveform-hint" id="waveformHint">Tap to unmute</span>
+            </span>
+
+            <svg
+              class="waveform-svg"
+              id="waveformSvg"
+              viewBox="0 0 280 68"
+              role="img"
+              aria-label="Visual waveform representing unmuting silence without playing audio"
+            ></svg>
+
+            <span class="waveform-caption" id="waveformCaption">
+              <strong>Click to unmute the silence</strong> — purely visual, no audio plays. Sometimes just letting thoughts out makes room to breathe.
+            </span>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>How a 40-minute session works</h2>
+          <p>Simple, low-pressure, and completely on your terms. No lengthy forms or awkward small talk.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card tilt-card" data-reveal>
+            <span class="step-num">1</span>
+            <h3>Confirm Boundaries &amp; Pick a Slot</h3>
+            <p>Review our 18+ and non-clinical scope below, then pick an open 40-minute slot. You can use a first name or nickname.</p>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <span class="step-num">2</span>
+            <h3>Join on Google Meet (Camera Optional)</h3>
+            <p>You'll receive a private call link via email. Keep your camera off if that feels safer—most callers prefer voice-only.</p>
+          </article>
+          <article class="card tilt-card" data-reveal>
+            <span class="step-num">3</span>
+            <h3>Talk Freely, Unpack Your Thoughts</h3>
+            <p>We listen first without interrupting or lecturing. If you want to think through your options near the end, we untangle them together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT WE OFFER VS WHAT WE DON'T -->
+    <section id="boundaries">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Clear boundaries keep this space safe</h2>
+          <p>Unmute is run by a student peer listener trained in active listening and Psychological First Aid basics—not a clinic. Please read this carefully before booking.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card scope-yes tilt-card" data-reveal>
+            <h3>What Unmute Offers (Peer Support)</h3>
+            <ul class="scope-list">
+              <li>Undivided, judgment-free listening for 40 minutes</li>
+              <li>A calm sounding board for exam stress, breakups, loneliness, family expectations, and career confusion</li>
+              <li>Emotional validation—helping you feel heard before jumping to "solutions"</li>
+              <li>Helping you organize your thoughts and spot your own next steps</li>
+              <li>Verified links to free government helplines or licensed therapists when you need clinical care</li>
+            </ul>
+          </article>
+          <article class="card scope-no tilt-card" data-reveal>
+            <h3>What Unmute Does NOT Offer</h3>
+            <ul class="scope-list">
+              <li>Therapy, psychotherapy, or clinical counselling</li>
+              <li>Diagnosis of depression, anxiety, ADHD, or any mental health condition</li>
+              <li>Medical, psychiatric, or medication advice of any kind</li>
+              <li>Emergency crisis intervention for suicide or self-harm (we stop &amp; refer to Tele-MANAS / Kiran)</li>
+              <li>Sessions for minors under 18 years of age</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION WITH 4-CHECKBOX DPDP CONSENT GATE -->
+    <section id="book" class="section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Book a Listening Session</h2>
+          <p>Currently running free 1-on-1 pilot sessions (40 mins). Please confirm all four boxes below to unlock the booking calendar.</p>
+        </div>
+
+        <div class="consent-box" data-reveal>
+          <div class="dpdp-note">
+            <strong>Data &amp; Privacy Notice (DPDP Act, 2023):</strong> We collect only your preferred name/alias and email address solely to send your call link and coordinate your session. Calls are never recorded, and we never sell or share your data. Email <a href="mailto:unmutelisten@gmail.com" data-config-email>unmutelisten@gmail.com</a> anytime to delete your booking record.
+          </div>
+
+          <div class="check-group" id="consentChecks">
+            <label class="check-item">
+              <input type="checkbox" class="consent-cb" autocomplete="off" />
+              <span>I confirm that I am <strong>18 years of age or older</strong>.</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" class="consent-cb" autocomplete="off" />
+              <span>I understand that Unmute is a <strong>peer-listening service, NOT therapy, counselling, or medical advice</strong>, and the listener is not a licensed mental health professional.</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" class="consent-cb" autocomplete="off" />
+              <span>I understand Unmute cannot handle active crises, suicidal thoughts, or self-harm emergencies, and I will contact <strong>Tele-MANAS (14416)</strong> or <strong>Kiran (1800-599-0019)</strong> if I feel unsafe.</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" class="consent-cb" autocomplete="off" />
+              <span>I freely consent to Unmute using my booking contact details solely to schedule and run my session, knowing I can request deletion at any time.</span>
+            </label>
+          </div>
+
+          <div class="booking-locked-msg" id="lockedMsg" role="status" aria-live="polite">
+            <span>Please tick all 4 boxes above to unlock available time slots.</span>
+            <span class="consent-count" id="consentCount">0 of 4 confirmed</span>
+          </div>
+
+          <noscript>
+            <p class="booking-locked-msg">
+              JavaScript is required to confirm the 4 consent checkboxes and unlock the booking embed.
+            </p>
+          </noscript>
+
+          <!-- UNLOCKED BOOKING EMBED (Stays locked/hidden & unloaded until all 4 boxes are checked) -->
+          <div class="booking-unlocked" id="bookingEmbed" hidden>
+            <iframe
+              id="bookingIframe"
+              class="embed-frame"
+              title="Book an Unmute Peer Listening Session"
+              loading="lazy"
+            ></iframe>
+            <p class="embed-fallback">
+              Calendar not loading on your network?
+              <a
+                href="https://cal.com/YOUR-USERNAME/40min"
+                data-config-href="CAL_DIRECT_URL"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong>Open booking page in a new tab →</strong>
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Frequently Asked Questions</h2>
+          <p>Straight answers so you know exactly what to expect before booking.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Is this therapy or counselling?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              No. Unmute is strictly non-clinical peer support run by a trained student listener. We do not diagnose conditions, treat mental illnesses, or advise on medication. If you are dealing with persistent clinical distress or trauma, we encourage reaching out to a licensed psychologist or psychiatrist.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Do I have to turn my camera on or share my real name?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              No to both. You are completely welcome to keep your camera off and use a nickname or first name only. We only ask for an email address so the Google Meet link can reach you—you can even use a secondary email.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Is my call recorded or shared with anyone?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Never. Sessions are not audio-recorded or video-recorded, and we do not keep personal case notes. The only exception to confidentiality is if there is an immediate, credible risk of physical harm to yourself or someone else.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Can we speak in Hinglish or Hindi?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Yes! You can speak comfortably in English, Hindi, or Hinglish—whatever feels most natural when you're venting.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Why is Unmute restricted to 18+ only?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Under India's Digital Personal Data Protection (DPDP) Act, 2023, processing personal data for individuals under 18 requires verifiable parental consent, and supporting minors carries specialized safeguarding requirements we cannot safely provide. If you are under 18 and need free, confidential support, please call <strong>Tele-MANAS (14416)</strong> or <strong>Childline (1098)</strong>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How do I delete my booking details after the call?</span>
+              <span class="icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Just send a one-line email to <a href="mailto:unmutelisten@gmail.com" data-config-email>unmutelisten@gmail.com</a> from the email you booked with saying "Delete my data," and we will permanently erase your calendar booking entry within 48 hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGENCY HELPLINES -->
+    <section id="helplines" class="section-alt">
+      <div class="container">
+        <div class="helpline-box" data-reveal>
+          <h2>Emergency &amp; Free Crisis Helplines (India)</h2>
+          <p>
+            If you are experiencing suicidal thoughts, urges to self-harm, or an acute panic/mental health emergency, please reach out directly to trained professionals right now. These services are free and confidential.
+          </p>
+          <div class="helpline-grid">
+            <div class="helpline-card">
+              <div>
+                <strong>Tele-MANAS (Govt. of India)</strong><br />
+                <small>24×7 free national mental health helpline (English, Hindi &amp; regional languages)</small>
+              </div>
+              <a class="call-link" href="tel:14416">Call 14416</a>
+              <small>Toll-free backup: <a href="tel:18008914416">1-800-891-4416</a></small>
+            </div>
+
+            <div class="helpline-card">
+              <div>
+                <strong>Kiran Mental Health Helpline (Govt. of India)</strong><br />
+                <small>24×7 support, crisis intervention &amp; rehabilitation</small>
+              </div>
+              <a class="call-link" href="tel:18005990019">Call 1800-599-0019</a>
+            </div>
+
+            <div class="helpline-card">
+              <div>
+                <strong>iCall (TISS Psychosocial Helpline)</strong><br />
+                <small>Free telephone &amp; email counselling by trained professionals</small>
+              </div>
+              <a class="call-link" href="tel:02225521111">Call 022-25521111</a>
+            </div>
+
+            <div class="helpline-card">
+              <div>
+                <strong>Vandrevala Foundation / Emergency 112</strong><br />
+                <small>24×7 crisis helpline • Dial 112 for immediate physical danger</small>
+              </div>
+              <a class="call-link" href="tel:+919999666555">Call +91 9999 666 555</a>
+              <small>Police / Ambulance (India): <a href="tel:112"><strong>112</strong></a></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY & LEGAL DISCLAIMER -->
+    <section id="privacy">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Privacy &amp; Legal Disclaimer</h2>
+        </div>
+        <div class="legal-card" data-reveal>
+          <h3>Non-Clinical Scope (Mental Healthcare Act, 2017)</h3>
+          <p>
+            Unmute is an independent, student-run peer-listening initiative. We are NOT licensed psychologists, psychiatrists, counsellors, therapists, or a "mental health establishment" under the Mental Healthcare Act, 2017. Sessions do not constitute medical advice, psychotherapy, diagnosis, or treatment. Always consult a qualified, RCI-licensed or registered healthcare professional for clinical mental health concerns.
+          </p>
+
+          <h3>Data Privacy &amp; Minimization (DPDP Act, 2023)</h3>
+          <p>
+            We follow strict data minimization: we collect only your chosen name/alias and email address through our booking tool solely to schedule and deliver your session link. We do not use invasive tracking cookies, do not record calls, do not store clinical notes, and never sell or disclose your personal data to third parties. Under India's Digital Personal Data Protection Act, 2023, you have the right to withdraw consent and request erasure of your contact information at any time by writing to <a href="mailto:unmutelisten@gmail.com" data-config-email>unmutelisten@gmail.com</a>.
+          </p>
+
+          <h3>Confidentiality &amp; Crisis Exception</h3>
+          <p>
+            Everything you share stays private between you and your listener. However, if you express an immediate intent or active plan to harm yourself or someone else, we will immediately pause the peer-listening session and connect you with emergency crisis resources (Tele-MANAS 14416 / Kiran 1800-599-0019 / 112).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-wrap">
+      <div>
+        <strong>Unmute</strong> — Peer Listening Space (India, 18+ Only)<br />
+        Contact / Data Deletion: <a href="mailto:unmutelisten@gmail.com" data-config-email>unmutelisten@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#boundaries">Boundaries</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#helplines">Crisis Helplines</a>
+        <a href="#" data-config-href="INSTAGRAM_URL" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="#" data-config-href="FEEDBACK_FORM_URL" target="_blank" rel="noopener noreferrer">Feedback</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING 60-SECOND CALM BREATHER PILL -->
+  <button
+    type="button"
+    class="breather-fab"
+    id="breatherFab"
+    aria-haspopup="dialog"
+    aria-controls="breatherModal"
+  >
+    <span class="breather-fab-dot" aria-hidden="true"></span>
+    <span>Need a 1-min breather?</span>
+  </button>
+
+  <!-- 4-4-4-4 BOX BREATHING MODAL -->
+  <div
+    class="breather-modal"
+    id="breatherModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="breatherTitle"
+    hidden
+  >
+    <div class="breather-panel">
+      <button type="button" class="breather-close" id="breatherClose" aria-label="Close breather">×</button>
+      <h2 class="breather-title" id="breatherTitle">60-Second Calm Breather</h2>
+      <p class="breather-sub">Box breathing (4-4-4-4). Follow the circle at your own pace.</p>
+
+      <div class="breather-stage">
+        <div class="breather-ring" aria-hidden="true"></div>
+        <div class="breather-circle" id="breatherCircle" aria-hidden="true"></div>
+        <div class="breather-readout" aria-live="polite">
+          <span class="breather-phase" id="breatherPhase">Inhale</span>
+          <span class="breather-count" id="breatherCount">4</span>
+        </div>
+      </div>
+
+      <p class="breather-timer" id="breatherTimer">01:00 remaining</p>
+
+      <div class="breather-controls">
+        <button type="button" class="btn btn-secondary btn-sm" id="breatherPauseBtn">Pause</button>
+        <button type="button" class="btn btn-primary btn-sm" id="breatherRestartBtn">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS (Zero tracking, zero build step; UI never blocked by 3D CDN) -->
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="scene3d.js" defer></script>
+</body>
+</html>

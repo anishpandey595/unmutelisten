@@ -6,10 +6,10 @@
  * Leave INSTAGRAM_URL or FEEDBACK_FORM_URL as "" to hide those footer links.
  */
 const BRAND_EMAIL = "unmutelisten@gmail.com";
-const CAL_EMBED_URL = "https://cal.com/YOUR-USERNAME/40min?embed=true";
-const CAL_DIRECT_URL = "https://cal.com/YOUR-USERNAME/40min";
-const INSTAGRAM_URL = "https://instagram.com/YOUR-USERNAME";
-const FEEDBACK_FORM_URL = "https://docs.google.com/forms/d/e/YOUR_FEEDBACK_FORM_ID/viewform";
+const CAL_EMBED_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe2L8vjukmUv-ISy9W7pdkL_1uL3bzJ7gXXgLKAKhGTIEGrhA/viewform?embedded=true";
+const CAL_DIRECT_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe2L8vjukmUv-ISy9W7pdkL_1uL3bzJ7gXXgLKAKhGTIEGrhA/viewform";
+const INSTAGRAM_URL = "";
+const FEEDBACK_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfqc8dCyBsubI9vXT1yBfEwLvvDSWRG_gksq20hYjnyat4IcQ/viewform";
 
 window.UNMUTE_CONFIG = Object.freeze({
   BRAND_EMAIL,

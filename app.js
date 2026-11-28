@@ -5,8 +5,7 @@
  *  1. Config hydration from config.js
  *  2. Warm Light / Calm Dark theme toggle (no tracking cookies)
  *  3. Mobile drawer menu
- *  4. DPDP 4-checkbox booking consent gate (all start unchecked; iframe stays
- *     locked, hidden, and unloaded until all 4 are manually checked)
+ *  4. Booking form embed hydration from config.js
  *  5. Accessible FAQ accordion
  *  6. 2D "Unmute the Silence" visual waveform micro-animation (no audio)
  *  7. 60-Second 4-4-4-4 box-breathing widget
@@ -109,53 +108,16 @@
     });
   }
 
-  // ===== 4. DPDP & 18+ BOOKING CONSENT GATE =====
-  const checkboxes = Array.from(document.querySelectorAll('.consent-cb'));
-  const lockedMsg = document.getElementById('lockedMsg');
-  const consentCount = document.getElementById('consentCount');
+  // ===== 4. DIRECT BOOKING FORM EMBED HYDRATION =====
   const bookingEmbed = document.getElementById('bookingEmbed');
   const bookingIframe = document.getElementById('bookingIframe');
 
-  function updateBookingGate() {
-    const checkedCount = checkboxes.filter((cb) => cb.checked).length;
-    const allChecked = checkboxes.length === 4 && checkedCount === 4;
-
-    if (consentCount) {
-      consentCount.textContent = `${checkedCount} of 4 confirmed`;
-    }
-
-    if (!lockedMsg || !bookingEmbed || !bookingIframe) return;
-
-    if (allChecked) {
-      lockedMsg.hidden = true;
-      lockedMsg.style.display = 'none';
-      bookingEmbed.hidden = false;
-      bookingEmbed.classList.add('visible');
-      if (calEmbedUrl && bookingIframe.getAttribute('src') !== calEmbedUrl) {
-        bookingIframe.setAttribute('src', calEmbedUrl);
-      }
-    } else {
-      lockedMsg.hidden = false;
-      lockedMsg.style.display = 'flex';
-      bookingEmbed.classList.remove('visible');
-      bookingEmbed.hidden = true;
-      if (bookingIframe.hasAttribute('src')) {
-        bookingIframe.removeAttribute('src');
-      }
-    }
+  if (bookingEmbed) {
+    bookingEmbed.hidden = false;
   }
-
-  // Always enforce all 4 checkboxes start unchecked (even on browser bfcache restore)
-  function resetConsentGate() {
-    checkboxes.forEach((cb) => {
-      cb.checked = false;
-    });
-    updateBookingGate();
+  if (bookingIframe && calEmbedUrl) {
+    bookingIframe.setAttribute('src', calEmbedUrl);
   }
-
-  resetConsentGate();
-  window.addEventListener('pageshow', resetConsentGate);
-  checkboxes.forEach((cb) => cb.addEventListener('change', updateBookingGate));
 
   // ===== 5. ACCESSIBLE FAQ ACCORDION =====
   document.querySelectorAll('.faq-q').forEach((btn) => {

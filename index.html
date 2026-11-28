@@ -222,12 +222,12 @@
       </div>
     </section>
 
-    <!-- BOOKING SECTION WITH 4-CHECKBOX DPDP CONSENT GATE -->
+    <!-- BOOKING SECTION (DPDP NOTICE + DIRECT GOOGLE FORM EMBED) -->
     <section id="book" class="section-alt">
       <div class="container">
         <div class="section-head" data-reveal>
           <h2>Book a Listening Session</h2>
-          <p>Currently running free 1-on-1 pilot sessions (40 mins). Please confirm all four boxes below to unlock the booking calendar.</p>
+          <p>Currently running free 1-on-1 pilot sessions (40 mins). Fill out the quick form below and confirm the 4 boundary boxes at the bottom to submit.</p>
         </div>
 
         <div class="consent-box" data-reveal>
@@ -235,38 +235,7 @@
             <strong>Data &amp; Privacy Notice (DPDP Act, 2023):</strong> We collect only your preferred name/alias and email address solely to send your call link and coordinate your session. Calls are never recorded, and we never sell or share your data. Email <a href="mailto:unmutelisten@gmail.com" data-config-email>unmutelisten@gmail.com</a> anytime to delete your booking record.
           </div>
 
-          <div class="check-group" id="consentChecks">
-            <label class="check-item">
-              <input type="checkbox" class="consent-cb" autocomplete="off" />
-              <span>I confirm that I am <strong>18 years of age or older</strong>.</span>
-            </label>
-            <label class="check-item">
-              <input type="checkbox" class="consent-cb" autocomplete="off" />
-              <span>I understand that Unmute is a <strong>peer-listening service, NOT therapy, counselling, or medical advice</strong>, and the listener is not a licensed mental health professional.</span>
-            </label>
-            <label class="check-item">
-              <input type="checkbox" class="consent-cb" autocomplete="off" />
-              <span>I understand Unmute cannot handle active crises, suicidal thoughts, or self-harm emergencies, and I will contact <strong>Tele-MANAS (14416)</strong> or <strong>Kiran (1800-599-0019)</strong> if I feel unsafe.</span>
-            </label>
-            <label class="check-item">
-              <input type="checkbox" class="consent-cb" autocomplete="off" />
-              <span>I freely consent to Unmute using my booking contact details solely to schedule and run my session, knowing I can request deletion at any time.</span>
-            </label>
-          </div>
-
-          <div class="booking-locked-msg" id="lockedMsg" role="status" aria-live="polite">
-            <span>Please tick all 4 boxes above to unlock available time slots.</span>
-            <span class="consent-count" id="consentCount">0 of 4 confirmed</span>
-          </div>
-
-          <noscript>
-            <p class="booking-locked-msg">
-              JavaScript is required to confirm the 4 consent checkboxes and unlock the booking embed.
-            </p>
-          </noscript>
-
-          <!-- UNLOCKED BOOKING EMBED (Stays locked/hidden & unloaded until all 4 boxes are checked) -->
-          <div class="booking-unlocked" id="bookingEmbed" hidden>
+          <div class="booking-embed" id="bookingEmbed">
             <iframe
               id="bookingIframe"
               class="embed-frame"
@@ -274,14 +243,14 @@
               loading="lazy"
             ></iframe>
             <p class="embed-fallback">
-              Calendar not loading on your network?
+              Form not loading on your network?
               <a
                 href="https://docs.google.com/forms/d/e/1FAIpQLSe2L8vjukmUv-ISy9W7pdkL_1uL3bzJ7gXXgLKAKhGTIEGrhA/viewform"
                 data-config-href="CAL_DIRECT_URL"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <strong>Open booking page in a new tab →</strong>
+                <strong>Open booking form in a new tab →</strong>
               </a>
             </p>
           </div>

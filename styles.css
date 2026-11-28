@@ -752,7 +752,7 @@ section {
   margin-right: 4px;
 }
 
-/* ===== BOOKING & DPDP CONSENT GATE ===== */
+/* ===== BOOKING & DPDP NOTICE ===== */
 .consent-box {
   background: var(--surface);
   border: 1.5px solid var(--border);
@@ -776,75 +776,13 @@ section {
   text-underline-offset: 2px;
 }
 
-.check-group {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-
-.check-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  cursor: pointer;
-  font-size: 0.94rem;
-  color: var(--text);
-  padding: 10px 12px;
-  border-radius: 10px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg);
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.check-item:hover {
-  border-color: var(--accent);
-}
-
-.check-item input[type="checkbox"] {
-  width: 20px;
-  height: 20px;
-  margin-top: 2px;
-  accent-color: var(--btn-primary-bg);
-  flex-shrink: 0;
-  cursor: pointer;
-}
-
-.booking-locked-msg {
-  font-size: 0.91rem;
-  color: var(--text-muted);
-  background: var(--bg);
-  padding: 14px 16px;
-  border-radius: 10px;
-  border: 1px dashed var(--border);
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  align-items: center;
-}
-
-.consent-count {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--accent);
-}
-
-.booking-unlocked {
-  display: none;
-  margin-top: 20px;
-  padding-top: 20px;
-  border-top: 1px solid var(--border);
-  animation: fadeIn 0.3s ease;
-}
-
-.booking-unlocked.visible {
+.booking-embed {
   display: block;
 }
 
 .embed-frame {
   width: 100%;
-  min-height: 620px;
+  min-height: 680px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: #FFFFFF;
@@ -1239,6 +1177,9 @@ footer a:hover {
   }
   .helpline-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .embed-frame {
+    min-height: 780px;
   }
   footer {
     padding: 40px 0 46px;
